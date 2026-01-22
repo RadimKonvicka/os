@@ -1,20 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../static/style.css">
-    <title>Feedback App</title>
-</head>
-<body>
-    <h1>Feedback Form</h1>
-    <form method="POST">
-        <label for="input">Enter your input:</label>
-        <input type="text" id="input" name="input" required>
-        <button type="submit">Submit</button>
-    </form>
-
-    {% extends "base.html" %}
+{% extends "base.html" %}
 {% from "macros.html" import input_field, textarea_field %}
 
 {% block title %}Feedback{% endblock %}
@@ -36,5 +20,3 @@
     {% endfor %}
 </ul>
 {% endblock %}
-</body>
-</html>
