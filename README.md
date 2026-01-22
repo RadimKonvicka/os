@@ -2,6 +2,9 @@
 
 Simple web application with feedback, weather, file upload, and selection features.
 
+## 🚀 Live Demo
+[Spustit aplikaci na Render.com](https://feedback-app.render.com) (Nasadí se automaticky z GitHubu)
+
 ## Features
 - Feedback form with validation
 - Weather lookup (mock)
